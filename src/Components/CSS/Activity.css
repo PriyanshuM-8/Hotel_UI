@@ -1,0 +1,148 @@
+.activity-Section {
+    display: grid;
+    grid-template-rows: repeat(1, 1fr);
+    /* margin: 0px 50px 50px 0px; */
+}
+
+.left-card {
+    display: grid;
+    grid-template-columns:6fr 1fr 1fr;
+    /* gap: 10%; */
+    margin-top: 5%;
+    direction: rtl;
+
+}
+
+
+.right-card {
+    display: grid;
+    grid-template-columns: 6fr 1fr 1fr;
+    margin-top: 5%;
+
+}
+
+.activity-text1 {
+    margin-top: 10%;
+    text-align: end;
+    justify-content: center;
+    align-items: center;
+    line-height: 1.5;
+    margin-right: 10%;
+    margin-left: 20%;
+}
+
+.activity-text2 {
+    margin-top: 10%;
+    text-align: justify;
+    justify-content: center;
+    align-items: center;
+    line-height: 1.5;
+    margin-left: 10%;
+    margin-right: 25%;
+}
+
+.left-card span,
+.right-card span {
+    font-size: 13px;
+    text-align: justify;
+    font-weight: 900;
+    font-family: monospace;
+    color: #988768;
+    letter-spacing: 4px;
+    line-height: 2;
+
+}
+
+.activity-Section .left-card p{
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: black;
+    letter-spacing: normal;
+    line-height: 1.5;
+    text-align: end;
+}
+.activity-Section .right-card p {
+     font-size: 0.9rem;
+    font-weight: 300;
+    color: black;
+    letter-spacing: normal;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.activity-Section .left-card img,
+.activity-Section .right-card img {
+    height: 280px;
+    width: 550px;
+    border-radius: 20px;
+    margin-right: 10%;
+}
+.activity-Section .right-card img{
+    margin-left: 10%;
+}
+
+.accordions-head{
+    margin: 5%;
+}
+.accordions-head p{
+    color: #988768;
+    letter-spacing: 2px;
+    line-height: 3;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.accordions-head h1{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.accordions-container{
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 10px;
+}
+.accordions-item{
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.accordions-header{
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.accordions-header h3{
+    font-size: 18px;
+    font-weight: 600;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.icon{
+    font-size: 24px;
+    font-weight: 300;
+}
+
+.accordions-content{
+    padding: 0 20px 20px 20px;
+    color: #555;
+    line-height: 1.6;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+
+@keyframes fadeIn {
+    from{
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
